@@ -62,10 +62,9 @@ Tax-loss harvesting works by offsetting capital losses against gains, reducing o
 
 ## 📷 Screenshots
 
-> Add screenshots here (recommended)
-/screenshots/Main_Dashboard.png
-/screenshots/Changing_harvesting.png
-> 
+![Main Dashboard](./screenshots/Main_Dashboard.png)
+
+![Changing Harvesting](./screenshots/Changing_harvesting.png)
 ---
 
 ## ⚠️ Disclaimer
