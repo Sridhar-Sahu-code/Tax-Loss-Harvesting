@@ -39,7 +39,7 @@ This app simplifies the process by:
 
 ## 🛠️ Tech Stack
 
-- **Frontend:** React / Next.js (based on your implementation)
+- **Frontend:** React.js
 - **Styling:** Tailwind CSS / CSS Modules
 - **Deployment:** Vercel
 
